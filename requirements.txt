@@ -1,0 +1,25 @@
+# ── Core AI providers (pick one) ─────────────────────────────────────────────
+groq>=0.9.0                   # free tier – recommended for students
+openai>=1.30.0                # paid – GPT-4o-mini
+
+# ── Memory & compression ──────────────────────────────────────────────────────
+pydantic>=2.7.0               # structured data models
+tiktoken>=0.7.0               # accurate token counting
+
+# ── Semantic retrieval (offline after first download) ─────────────────────────
+sentence-transformers>=2.7.0  # ~80 MB model, runs on CPU, no GPU needed
+scikit-learn>=1.3.0           # cosine similarity
+numpy>=1.26.0                 # vector maths
+
+# ── Web search (optional – agent works offline without these) ─────────────────
+duckduckgo-search>=6.0.0      # free, no API key
+tavily-python>=0.3.0          # better results, free tier at tavily.com
+requests>=2.31.0              # HTTP calls (weather, exchange rates)
+beautifulsoup4>=4.12.0        # HTML parsing
+
+# ── Config & utilities ────────────────────────────────────────────────────────
+python-dotenv>=1.0.0          # .env file loading
+rich>=13.7.0                  # coloured terminal output
+
+# ── Optional: Gradio web UI (uncomment if you want a browser interface) ───────
+# gradio>=4.36.0
